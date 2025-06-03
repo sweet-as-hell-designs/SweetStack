@@ -15,7 +15,7 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <IncludeSymbols>true</IncludeSymbols>
     <IncludeSource>true</IncludeSource>
-    <RepositoryUrl>https://github.com/adamw/sweet</RepositoryUrl>
+    <RepositoryUrl>https://github.com/adamwhitney651/sweet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReleaseNotes>Initial release</PackageReleaseNotes>
     <PackageTags>AI, Groovy, Quantum, Azure</PackageTags>
