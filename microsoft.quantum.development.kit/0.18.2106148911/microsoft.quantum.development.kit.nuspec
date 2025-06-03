@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Microsoft.Quantum.Development.Kit</id>
+    <version>0.18.2106148911</version>
+    <title>Microsoft Quantum Development Kit</title>
+    <authors>Microsoft</authors>
+    <owners>QuantumEngineering, Microsoft</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>images\qdk-nuget-icon.png</icon>
+    <projectUrl>https://docs.microsoft.com/azure/quantum</projectUrl>
+    <description>Provides tools for developing quantum algorithms in the Q# programming language.</description>
+    <releaseNotes>See: https://docs.microsoft.com/azure/quantum/qdk-relnotes/</releaseNotes>
+    <copyright>© Microsoft Corporation. All rights reserved.</copyright>
+    <tags>Quantum Q# QSharp</tags>
+    <dependencies>
+      <dependency id="Microsoft.Quantum.Simulators" version="0.18.2106148911" />
+    </dependencies>
+  </metadata>
+</package>

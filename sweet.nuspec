@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <metadata>
+    <id>Sweet</id>
+    <version>1.0.0</version>
+    <authors>Adam Whitney</authors>
+    <owners>Sweet As Hell Designs</owners>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <copyright>Copyright © 2024 Sweet As Hell Designs. All Rights Reserved.</copyright>
+    <projectUrl>https://sweetashelldesigns.com</projectUrl>
+    <description>Description of your Sweet package</description>
+    <releaseNotes>Initial release</releaseNotes>
+    <tags>AI, Groovy, Quantum, Azure</tags>
+  </metadata>
+</package>

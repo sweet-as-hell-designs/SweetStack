@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Microsoft.Quantum.Compiler</id>
+    <version>0.28.302812</version>
+    <title></title>
+    <authors>Microsoft</authors>
+    <owners>QuantumEngineering, Microsoft</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>images\qdk-nuget-icon.png</icon>
+    <projectUrl>https://github.com/microsoft/qsharp-compiler</projectUrl>
+    <description>The Q# compiler.</description>
+    <releaseNotes>See: https://docs.microsoft.com/azure/quantum/qdk-relnotes/</releaseNotes>
+    <copyright>© Microsoft Corporation. All rights reserved.</copyright>
+    <tags>Quantum Q# QSharp</tags>
+    <dependencies>
+      <dependency id="Newtonsoft.Json.Bson" version="1.0.2" />
+      <dependency id="System.CodeDom" version="5.0.0" />
+      <dependency id="Bond.CSharp" version="9.0.3" />
+      <dependency id="Newtonsoft.Json" version="13.0.1" />
+      <dependency id="System.Collections.Immutable" version="1.6.0" />
+      <dependency id="FSharp.Core" version="4.7.0" />
+      <dependency id="System.ValueTuple" version="4.4.0" />
+      <dependency id="Microsoft.VisualStudio.LanguageServer.Protocol" version="17.2.8" />
+      <dependency id="Markdig.Signed" version="0.20.0" />
+      <dependency id="YamlDotNet" version="7.0.0" />
+      <dependency id="FParsec" version="1.0.3" />
+      <dependency id="Microsoft.CodeAnalysis.CSharp" version="3.6.0" />
+    </dependencies>
+  </metadata>
+</package>

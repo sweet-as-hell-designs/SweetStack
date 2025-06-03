@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>Microsoft.Quantum.Sdk</id>
+    <version>0.28.302812</version>
+    <title>Microsoft Quantum Sdk</title>
+    <authors>Microsoft</authors>
+    <owners>QuantumEngineering, Microsoft</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>images\qdk-nuget-icon.png</icon>
+    <projectUrl>https://github.com/microsoft/qsharp-compiler</projectUrl>
+    <description>The Microsoft Quantum Sdk for developing in Q#.</description>
+    <releaseNotes>See: https://docs.microsoft.com/azure/quantum/qdk-relnotes/</releaseNotes>
+    <copyright>© Microsoft Corporation. All rights reserved.</copyright>
+    <tags>Quantum Q# QSharp</tags>
+    <packageTypes>
+      <packageType name="Sdk" />
+    </packageTypes>
+  </metadata>
+</package>
