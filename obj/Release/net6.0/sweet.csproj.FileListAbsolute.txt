@@ -1,0 +1,14 @@
+C:\Users\adamw\production_testing\sweet\bin\Release\net6.0\FSharp.Core.xml
+C:\Users\adamw\production_testing\sweet\bin\Release\net6.0\sweet.deps.json
+C:\Users\adamw\production_testing\sweet\bin\Release\net6.0\sweet.dll
+C:\Users\adamw\production_testing\sweet\bin\Release\net6.0\sweet.pdb
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.csproj.AssemblyReference.cache
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.AssemblyInfoInputs.cache
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.AssemblyInfo.cs
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.csproj.CoreCompileInputs.cache
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.sourcelink.json
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.dll
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\refint\sweet.dll
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\sweet.pdb
+C:\Users\adamw\production_testing\sweet\obj\Release\net6.0\ref\sweet.dll

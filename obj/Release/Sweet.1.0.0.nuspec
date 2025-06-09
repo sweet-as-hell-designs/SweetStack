@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Sweet</id>
+    <version>1.0.0</version>
+    <authors>Adam Whitney</authors>
+    <icon>groovyAI.png</icon>
+    <projectUrl>https://sweetashelldesigns.com/</projectUrl>
+    <description>Your package description here</description>
+    <releaseNotes>Initial release</releaseNotes>
+    <copyright>Copyright © 2024 Sweet As Hell Designs. All Rights Reserved.</copyright>
+    <tags>AI, Groovy, Quantum, Azure</tags>
+    <repository type="git" url="https://github.com/adamwhitney651/sweet" commit="a8757639fa58227da55022524b36e01aca7556de" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="Azure.Core" version="1.36.0" exclude="Build,Analyzers" />
+        <dependency id="Azure.Identity" version="1.10.4" exclude="Build,Analyzers" />
+        <dependency id="Azure.Quantum.Jobs" version="1.0.0-beta.3" exclude="Build,Analyzers" />
+        <dependency id="Azure.Storage.Blobs" version="12.19.1" exclude="Build,Analyzers" />
+        <dependency id="Azure.Storage.Common" version="12.18.1" exclude="Build,Analyzers" />
+        <dependency id="Bond.CSharp" version="9.0.3" exclude="Build,Analyzers" />
+        <dependency id="Bond.Core.CSharp" version="9.0.3" exclude="Build,Analyzers" />
+        <dependency id="Bond.Runtime.CSharp" version="9.0.3" exclude="Build,Analyzers" />
+        <dependency id="FParsec" version="1.0.3" exclude="Build,Analyzers" />
+        <dependency id="FSharp.Core" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="Humanizer.Core" version="2.14.1" exclude="Build,Analyzers" />
+        <dependency id="Markdig.Signed" version="0.30.4" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Azure.Quantum.Client" version="0.28.302812" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Bcl.AsyncInterfaces" version="1.1.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CSharp" version="4.4.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CodeAnalysis.Analyzers" version="3.3.3" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CodeAnalysis.CSharp" version="3.6.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CodeAnalysis.CSharp.Workspaces" version="3.6.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CodeAnalysis.Common" version="3.6.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CodeAnalysis.Workspaces.Common" version="3.6.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Identity.Client" version="4.58.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Identity.Client.Extensions.Msal" version="4.58.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.NETCore.Platforms" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Win32.Primitives" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="NETStandard.Library" version="1.6.1" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Buffers" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.CodeDom" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Collections" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Collections.Concurrent" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Collections.Immutable" version="1.6.0" exclude="Build,Analyzers" />
+        <dependency id="System.Composition" version="1.0.31" exclude="Build,Analyzers" />
+        <dependency id="System.Console" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Diagnostics.Debug" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.IO" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.IO.Compression" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.IO.FileSystem" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Linq" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Linq.Expressions" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Net.Http" version="4.3.4" exclude="Build,Analyzers" />
+        <dependency id="System.Net.Primitives" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Net.Sockets" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Numerics.Vectors" version="4.5.0" exclude="Build,Analyzers" />
+        <dependency id="System.ObjectModel" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Resources.ResourceManager" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.CompilerServices.Unsafe" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.Extensions" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.InteropServices" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.InteropServices.RuntimeInformation" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.Numerics" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Encodings.Web" version="4.7.2" exclude="Build,Analyzers" />
+        <dependency id="System.Threading.Tasks" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Threading.Tasks.Extensions" version="4.5.4" exclude="Build,Analyzers" />
+        <dependency id="WindowsAzure.Storage" version="9.3.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\adamw\production_testing\sweet\bin\Release\net6.0\sweet.dll" target="lib\net6.0\sweet.dll" />
+    <file src="C:\Users\adamw\production_testing\sweet\groovyAI.png" target="\groovyAI.png" />
+    <file src="C:\Users\adamw\production_testing\sweet\LICENSE" target="LICENSE" />
+  </files>
+</package>

@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCopyrightAttribute("Copyright © 2024 Sweet As Hell Designs. All Rights Reserved.")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Your package description here")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1cecbe149e64ddb37e6af3485f335641dbacf9ab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8757639fa58227da55022524b36e01aca7556de")]
 [assembly: System.Reflection.AssemblyProductAttribute("sweet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sweet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
